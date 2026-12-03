@@ -1,4 +1,17 @@
 {
   "version": 2,
-  "cases": []
+  "cases": [
+    {
+      "problem": "I'll keep option A: «A · Ocean waves layer».",
+      "before": "",
+      "after": "d13 $ slow 4 $ n \"0 1 2\" # s \"seashore_fluid\" # gain 0.7 # room 0.95 # size 0.98 # lpf 1800",
+      "why": "Soft sea texture, slow and atmospheric.",
+      "genre": "",
+      "song": "Flamenco Fusion Ocean Waves",
+      "song_id": "p1796284089030",
+      "title": "A · Ocean waves layer",
+      "created": 1796288988.844179,
+      "uid": "d15a64bee9db4dd0"
+    }
+  ]
 }
