@@ -2,6 +2,16 @@
   "version": 2,
   "memories": [
     {
+      "uid": "f3671f26215f4537",
+      "scope": "global",
+      "scope_key": "",
+      "text": "Save as a preset that I need options and samples to be always louder so I can choose properly",
+      "text_en": "",
+      "subject": "",
+      "source": "chat",
+      "evidence": 1
+    },
+    {
       "uid": "dcdb4a64bbbc4fe6",
       "scope": "global",
       "scope_key": "",
