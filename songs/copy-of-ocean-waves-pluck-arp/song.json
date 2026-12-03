@@ -1,5 +1,5 @@
 {
-  "name": "Copy of Ocean Waves + Pluck Arp",
+  "name": "Flamenco Fusion Ocean Waves",
   "bpm": 98,
   "tracks": [
     {
@@ -84,6 +84,13 @@
       "name": "Palmas",
       "kind": "percusion",
       "code": "degradeBy 0.08 $ struct \"<[t t ~ t t t ~ t t ~ t t t t ~ t] [t ~ t t ~ t t ~ t t ~ t ~ t t t] [t t t ~ t t ~ t t t ~ t t ~ t t]>\" $ n (irand 3) # s \"claps_vcsl\" # speed (range 0.85 1.18 rand) # gain (range 1.0 1.4 rand) # room 0.18 # pan (range 0.3 0.7 rand)",
+      "muted": false
+    },
+    {
+      "id": "d13",
+      "name": "Ocean Waves",
+      "kind": "textura",
+      "code": "slow 4 $ n \"0 1 2\" # s \"seashore_fluid\" # gain 0.7 # room 0.95 # size 0.98 # lpf 1800",
       "muted": false
     }
   ],

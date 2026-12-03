@@ -1,4 +1,4 @@
--- Copy of Ocean Waves + Pluck Arp
+-- Flamenco Fusion Ocean Waves
 -- Hecho con Tidal Studio · 98 BPM
 
 setcps (98/60/4)
@@ -38,3 +38,6 @@ d11 $ struct "t ~ ~ t ~ ~ t ~" $ n "<[a3,c4,e4] [g3,b3,d4] [f3,a3,c4] [e3,gs3,b3
 
 -- Palmas (percusion)
 d12 $ degradeBy 0.08 $ struct "<[t t ~ t t t ~ t t ~ t t t t ~ t] [t ~ t t ~ t t ~ t t ~ t ~ t t t] [t t t ~ t t ~ t t t ~ t t ~ t t]>" $ n (irand 3) # s "claps_vcsl" # speed (range 0.85 1.18 rand) # gain (range 1.0 1.4 rand) # room 0.18 # pan (range 0.3 0.7 rand)
+
+-- Ocean Waves (textura)
+d13 $ slow 4 $ n "0 1 2" # s "seashore_fluid" # gain 0.7 # room 0.95 # size 0.98 # lpf 1800

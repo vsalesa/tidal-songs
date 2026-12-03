@@ -1,6 +1,6 @@
-# Copy of Ocean Waves + Pluck Arp
+# Flamenco Fusion Ocean Waves
 
-**98 BPM** · 12 pistas
+**98 BPM** · 13 pistas
 
 | Pista | Nombre | Código |
 |---|---|---|
@@ -16,5 +16,6 @@
 | `d10` | Sub Bass | `struct "t ~ t ~ t ~ t ~" $ n "<a2 g2 f2 e2>" # s "ts_sub" # legato 1.4 # lpf 280 # shape 0.25 # gain 1.05` |
 | `d11` | Nylon Chords | `struct "t ~ ~ t ~ ~ t ~" $ n "<[a3,c4,e4] [g3,b3,d4] [f3,a3,c4] [e3,gs3,b3]>" # s "acoustic_guitar_nylon_musyng" # legato 0.35 # gain 0.82 # room 0.12 # pan 0.45` |
 | `d12` | Palmas | `degradeBy 0.08 $ struct "<[t t ~ t t t ~ t t ~ t t t t ~ t] [t ~ t t ~ t t ~ t t ~ t ~ t t t] [t t t ~ t t ~ t t t ~ t t ~ t t]>" $ n (irand 3) # s "claps_vcsl" # speed (range 0.85 1.18 rand) # gain (range 1.0 1.4 rand) # room 0.18 # pan (range 0.3 0.7 rand)` |
+| `d13` | Ocean Waves | `slow 4 $ n "0 1 2" # s "seashore_fluid" # gain 0.7 # room 0.95 # size 0.98 # lpf 1800` |
 
 Abre `song.tidal` en tu editor de TidalCycles, o abre la canción desde Tidal Studio (Mis proyectos → GitHub).
