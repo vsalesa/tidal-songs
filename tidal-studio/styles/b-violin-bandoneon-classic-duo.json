@@ -1,0 +1,88 @@
+{
+  "version": 1,
+  "name": "B — Violin + bandoneon (classic duo)",
+  "genre": "",
+  "bpm": 120,
+  "key": "Am",
+  "description": "Violin takes the soaring melody (vsco_violins_arco), bandoneon answers with inner harmonies — the classic Piazzolla texture. Bass stays, strings shortened to stabs.",
+  "roles": [
+    {
+      "role": "bajo",
+      "name": "Bass ostinato",
+      "sounds": [
+        "acoustic_bass_fluid"
+      ],
+      "fx": "# legato 1.1 # gain 1.1 # room 0.2",
+      "groove": ""
+    },
+    {
+      "role": "armonia",
+      "name": "String stabs",
+      "sounds": [
+        "vsco_cellos_arco"
+      ],
+      "fx": "# legato 0.4 # gain 1.1 # room 0.3",
+      "groove": ""
+    },
+    {
+      "role": "melodia",
+      "name": "Violin melody",
+      "sounds": [
+        "vsco_violins_arco"
+      ],
+      "fx": "# legato 1.0 # room 0.5 # gain 1.2",
+      "groove": ""
+    },
+    {
+      "role": "armonia",
+      "name": "Bandoneon inner",
+      "sounds": [
+        "tango_accordion_fluid"
+      ],
+      "fx": "# legato 1.2 # room 0.4 # gain 0.95",
+      "groove": ""
+    },
+    {
+      "role": "percusion",
+      "name": "Claves",
+      "sounds": [],
+      "fx": "# gain 0",
+      "groove": "s \"~ ~ ~ ~\" # gain 0"
+    }
+  ],
+  "forma": [],
+  "from_song": "B — Violin + bandoneon (classic duo)",
+  "literal": [
+    {
+      "id": "d1",
+      "name": "Bass ostinato",
+      "kind": "bajo",
+      "code": "note \"<[a2 a2 e3 a2] [g2 g2 d3 g2] [f2 f2 c3 f2] [e2 e2 b2 e2]>\" # s \"acoustic_bass_fluid\" # legato 1.1 # gain 1.1 # room 0.2"
+    },
+    {
+      "id": "d2",
+      "name": "String stabs",
+      "kind": "armonia",
+      "code": "note \"<[a3,c4,e4] [g3,b3,d4] [f3,a3,c4] [e3,af3,b3]>\" # s \"vsco_cellos_arco\" # legato 0.4 # gain 1.1 # room 0.3"
+    },
+    {
+      "id": "d3",
+      "name": "Violin melody",
+      "kind": "melodia",
+      "code": "note \"<[~ e5 d5 c5 b4] [a4 a4 g4 ~] [f4 g4 a4 c5 e5] e5>\" # s \"vsco_violins_arco\" # legato 1.0 # room 0.5 # gain 1.2"
+    },
+    {
+      "id": "d4",
+      "name": "Bandoneon inner",
+      "kind": "armonia",
+      "code": "note \"<a4,c5 g4,b4 f4,a4 e4,af4>\" # s \"tango_accordion_fluid\" # legato 1.2 # room 0.4 # gain 0.95"
+    },
+    {
+      "id": "d5",
+      "name": "Claves",
+      "kind": "percusion",
+      "code": "s \"~ ~ ~ ~\" # gain 0"
+    }
+  ],
+  "id": "b-violin-bandoneon-classic-duo"
+}
