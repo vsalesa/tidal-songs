@@ -1,0 +1,223 @@
+{
+  "version": 1,
+  "name": "B — Terceras con d3",
+  "genre": "",
+  "bpm": 120,
+  "key": "Am",
+  "description": "Toca una tercera por encima de la melodía principal — crea ese sonido clásico de dos bandoneones al unísono que tanto define el tango de salón.",
+  "roles": [
+    {
+      "role": "bajo",
+      "name": "Bass ostinato",
+      "sounds": [
+        "acoustic_bass_fluid"
+      ],
+      "fx": "# legato 1.1 # gain (range 0.9 1.15 $ slow 16 sine) # room 0.2",
+      "groove": ""
+    },
+    {
+      "role": "armonia",
+      "name": "String harmonies",
+      "sounds": [
+        "string_ensemble_2_fluid"
+      ],
+      "fx": "# legato 1.3 # room 0.72 # size 0.88 # gain 0.9",
+      "groove": ""
+    },
+    {
+      "role": "melodia",
+      "name": "Bandoneon melody",
+      "sounds": [
+        "tango_accordion_fluid",
+        "tango_accordion_musyng"
+      ],
+      "fx": "# legato 0.95 # room 0.88 # size 0.92 # gain 1.15",
+      "groove": ""
+    },
+    {
+      "role": "percusion",
+      "name": "Marcato cellos",
+      "sounds": [
+        "vsco_cellos_arco"
+      ],
+      "fx": "# legato 0.35 # gain 0.9 # room 0.3",
+      "groove": "note \"<[a3 ~ ~ a3 ~ a3 ~ ~] [g3 ~ ~ g3 ~ g3 ~ ~] [f3 ~ ~ f3 ~ f3 ~ ~] [e3 ~ ~ e3 ~ e3 ~ ~]>\" # s \"vsco_cellos_arco\" # legato 0.35 # gain 0.9 # room 0.3"
+    },
+    {
+      "role": "percusion",
+      "name": "Claves",
+      "sounds": [
+        "claves"
+      ],
+      "fx": "# gain 0.75 # room 0.2",
+      "groove": "n \"0 ~ 0 ~ ~ 0 ~ ~\" # s \"claves\" # gain 0.75 # room 0.2"
+    },
+    {
+      "role": "melodia",
+      "name": "Violin counter-melody",
+      "sounds": [
+        "vsco_violins_arco"
+      ],
+      "fx": "# legato 0.95 # room 0.45 # gain 1.1",
+      "groove": ""
+    },
+    {
+      "role": "armonia",
+      "name": "Piano comping",
+      "sounds": [
+        "bright_acoustic_piano_fluid"
+      ],
+      "fx": "# legato 0.8 # gain 0.95 # room 0.88 # size 0.85",
+      "groove": ""
+    },
+    {
+      "role": "melodia",
+      "name": "Cello counter-line",
+      "sounds": [
+        "vsco_cellos_pizz"
+      ],
+      "fx": "# legato 0.4 # gain 0.8 # room 0.3",
+      "groove": ""
+    },
+    {
+      "role": "armonia",
+      "name": "Harp arpeggios",
+      "sounds": [
+        "vsco_harp"
+      ],
+      "fx": "# legato 0.45 # gain 0 # room 0.65 # size 0.8",
+      "groove": ""
+    },
+    {
+      "role": "armonia",
+      "name": "Horn pad",
+      "sounds": [
+        "french_horn_fluid"
+      ],
+      "fx": "# legato 1.8 # room 0.7 # size 0.9 # gain 0.7",
+      "groove": ""
+    },
+    {
+      "role": "melodia",
+      "name": "Flute ornaments",
+      "sounds": [
+        "vsco_flute"
+      ],
+      "fx": "# legato 0.55 # gain 0.7 # room 0.5 # size 0.7",
+      "groove": ""
+    },
+    {
+      "role": "percusion",
+      "name": "Guiro habanera",
+      "sounds": [
+        "guiro"
+      ],
+      "fx": "# gain 0.6 # room 0.15 # pan 0",
+      "groove": "s \"guiro ~ [guiro guiro] ~\" # gain 0.6 # room 0.15 # pan 0"
+    },
+    {
+      "role": "percusion",
+      "name": "Shaker bed",
+      "sounds": [
+        "shaker_small"
+      ],
+      "fx": "# gain 0.5 # room 0.2 # pan 0.35",
+      "groove": "s \"shaker_small ~ shaker_small ~ shaker_small shaker_small ~ ~\" # gain 0.5 # room 0.2 # pan 0.35"
+    },
+    {
+      "role": "bajo",
+      "name": "Contrabass doubling",
+      "sounds": [
+        "vsco_contrabass_arco"
+      ],
+      "fx": "# legato 1.2 # gain 0.8 # room 0.3",
+      "groove": ""
+    },
+    {
+      "role": "melodia",
+      "name": "Bandoneon 2 terceras",
+      "sounds": [
+        "tango_accordion_fatboy"
+      ],
+      "fx": "# legato 0.92 # pan 0 # gain 1.15 # room 0.88 # size 0.92",
+      "groove": ""
+    }
+  ],
+  "forma": [],
+  "from_song": "B — Terceras con d3",
+  "literal": [
+    {
+      "id": "d1",
+      "name": "Bass ostinato",
+      "kind": "bajo",
+      "code": "note \"<[a2 a2 e3 a2] [g2 g2 d3 g2] [f2 f2 c3 f2] [e2 e2 b2 e2]>\" # s \"acoustic_bass_fluid\" # legato 1.1 # gain (range 0.9 1.15 $ slow 16 sine) # room 0.2"
+    },
+    {
+      "id": "d2",
+      "name": "String harmonies",
+      "kind": "armonia",
+      "code": "note \"<[a3,c4,e4] [g3,b3,d4] [f3,a3,c4] [e3,af3,b3]>\" # s \"string_ensemble_2_fluid\" # legato 1.3 # room 0.72 # size 0.88 # gain 0.9"
+    },
+    {
+      "id": "d3",
+      "name": "Bandoneon melody",
+      "kind": "melodia",
+      "code": "note \"<[e5 ~ cs5 d5] [e5 ~ a5 ~] [g5 fs5 e5 d5] [cs5 ~ d5 ~] [e5 f5 ~ e5] [d5 ~ c5 b4] [c5 d5 e5 ~] [a4 ~@3] [~ bf4 b4 c5] [d5 e5 f5 ~] [e5 ~ d5 cs5] [d5 c5 b4 a4] [b4 c5 d5 e5] [f5 ~ e5 d5] [c5 b4 a4 ~] [e5 ~@3]>\" # s \"<tango_accordion_musyng tango_accordion_fluid>\" # legato 0.95 # room 0.88 # size 0.92 # gain 1.15"
+    },
+    {
+      "id": "d4",
+      "name": "Marcato cellos",
+      "kind": "percusion",
+      "code": "note \"<[a3 ~ ~ a3 ~ a3 ~ ~] [g3 ~ ~ g3 ~ g3 ~ ~] [f3 ~ ~ f3 ~ f3 ~ ~] [e3 ~ ~ e3 ~ e3 ~ ~]>\" # s \"vsco_cellos_arco\" # legato 0.35 # gain 0.9 # room 0.3"
+    },
+    {
+      "id": "d5",
+      "name": "Claves",
+      "kind": "percusion",
+      "code": "n \"0 ~ 0 ~ ~ 0 ~ ~\" # s \"claves\" # gain 0.75 # room 0.2"
+    },
+    {
+      "id": "d6",
+      "name": "Violin counter-melody",
+      "kind": "melodia",
+      "code": "note \"<~ [e5 d5 c5 b4] ~ [e5 ~ d5 cs5] ~ [c5 b4 a4 ~] ~ [~ af4 a4 b4] [c5 ~ b4 ~] ~ [~ a4 b4 c5] ~ [~ f5 e5 d5] [c5 ~ b4 ~] ~ [e5 ~@3]>\" # s \"vsco_violins_arco\" # legato 0.95 # room 0.45 # gain 1.1"
+    },
+    {
+      "id": "d7",
+      "name": "Piano comping",
+      "kind": "armonia",
+      "code": "note \"<[[a3,c4,e4] ~ [a3,c4,e4] ~ [a3,c4,e4] ~ ~ ~] [[g3,b3,d4] ~ [g3,b3,d4] ~ [g3,b3,d4] ~ ~ ~] [[f3,a3,c4] ~ [f3,a3,c4] ~ [f3,a3,c4] ~ ~ ~] [[e3,af3,b3] ~ [e3,af3,b3] ~ ~ [e3,af3,b3] ~ ~] [~ [a3,c4,e4] ~ e4 ~ [a3,c4,e4] c5 ~] [~ [g3,b3,d4] ~ d4 ~ [g3,b3,d4] b4 ~] [~ [f3,a3,c4] ~ c4 ~ [f3,a3,c4] a4 ~] [~ [e3,af3,b3] ~ b3 ~ [e3,af3,b3] ~ ~] [~ [a3,c4,e4] [a3,c4,e4] ~ ~ [a3,c4,e4] [a3,c4,e4] ~] [~ [g3,b3,d4] [g3,b3,d4] ~ ~ [g3,b3,d4] [g3,b3,d4] ~] [~ [f3,a3,c4] [f3,a3,c4] ~ ~ [f3,a3,c4] [f3,a3,c4] ~] [~ [e3,af3,b3] [e3,af3,b3] ~ ~ ~ [e3,af3,b3] ~]>\" # s \"bright_acoustic_piano_fluid\" # legato 0.8 # gain 0.95 # room 0.88 # size 0.85"
+    },
+    {
+      "id": "d8",
+      "name": "Cello counter-line",
+      "kind": "melodia",
+      "code": "note \"<[~ c4 ~ e4] [~ d4 ~ b3] [~ a3 ~ c4] [~ b3 ~ gs3]>\" # s \"vsco_cellos_pizz\" # legato 0.4 # gain 0.8 # room 0.3"
+    },
+    {
+      "id": "d9",
+      "name": "Harp arpeggios",
+      "kind": "armonia",
+      "code": "note \"<[a3 c4 e4 a4 ~ ~ ~ ~] [g3 b3 d4 g4 ~ ~ ~ ~] [f3 a3 c4 f4 ~ ~ ~ ~] [e3 af3 b3 e4 ~ ~ ~ ~]>\" # s \"vsco_harp\" # legato 0.45 # gain 0 # room 0.65 # size 0.8"
+    },
+    {
+      "id": "d10",
+      "name": "Horn pad",
+      "kind": "armonia",
+      "code": "note \"<c4 b3 a3 b3>\" # s \"french_horn_fluid\" # legato 1.8 # room 0.7 # size 0.9 # gain 0.7"
+    },
+    {
+      "id": "d11",
+      "name": "Flute ornaments",
+      "kind": "melodia",
+      "code": "note \"<[e5 ~ c5 e5] ~ [a5 ~ g5 e5] ~ [a5 g5 ~ e5] ~ [f5 e5 d5 ~] ~ ~ [d5 ~ b4 d5] ~ [c5 ~ a4 c5] ~ ~ [e5 d5 c5 ~] ~>\" # s \"vsco_flute\" # legato 0.55 # gain 0.7 # room 0.5 # size 0.7"
+    },
+    {
+      "id": "d12",
+      "name": "Guiro habanera",
+      "kind": "percusion",
+      "code": "s \"guiro ~ [guiro guiro] ~\" # gain 0.6 # room 0.15 # pan 0"
+    }
+  ],
+  "id": "b-terceras-con-d3"
+}
