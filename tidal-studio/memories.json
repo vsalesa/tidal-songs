@@ -2,6 +2,16 @@
   "version": 2,
   "memories": [
     {
+      "uid": "8fa4ab786a6041bc",
+      "scope": "global",
+      "scope_key": "",
+      "text": "double check is a proper tempo setting decision",
+      "text_en": "",
+      "subject": "",
+      "source": "manual",
+      "evidence": 1
+    },
+    {
       "uid": "f3671f26215f4537",
       "scope": "global",
       "scope_key": "",
