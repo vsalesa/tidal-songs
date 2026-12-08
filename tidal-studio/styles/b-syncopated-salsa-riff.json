@@ -1,0 +1,152 @@
+{
+  "version": 1,
+  "name": "B · Syncopated salsa riff",
+  "genre": "salsa",
+  "bpm": 180,
+  "key": "",
+  "description": "One trumpet but with more notes and anticipations — the rhythm pushes forward, very alive and danceable.",
+  "roles": [
+    {
+      "role": "melodia",
+      "name": "Salsa Trumpet",
+      "sounds": [
+        "vsco_trumpet_vib"
+      ],
+      "fx": "# legato 0.7 # room 0.3 # gain 0.95",
+      "groove": ""
+    },
+    {
+      "role": "percusion",
+      "name": "Congas (tumbao)",
+      "sounds": [
+        "congas"
+      ],
+      "fx": "# gain \"0.75 0.65 1 0.65 0.75 0.65 1 1\" # pan 0.4",
+      "groove": "mask \"<f!4 t!12>\" $ s \"congas:0 congas:1 congas:12 congas:1 congas:0 congas:1 congas:6 congas:22\" # gain \"0.75 0.65 1 0.65 0.75 0.65 1 1\" # pan 0.4"
+    },
+    {
+      "role": "percusion",
+      "name": "Bongo (martillo)",
+      "sounds": [
+        "bongos"
+      ],
+      "fx": "# gain \"0.95 0.75 0.9 0.75 0.95 0.75 1 0.75\" -} # pan 0.6",
+      "groove": "mask \"<f!4 t!4 f!8>\" $ s \"bongos:0 bongos:6 bongos:2 bongos:6 bongos:0 bongos:6 bongos:16 bongos:7\" {- # gain \"0.95 0.75 0.9 0.75 0.95 0.75 1 0.75\" -} # pan 0.6"
+    },
+    {
+      "role": "bajo",
+      "name": "Upright bass (tumbao)",
+      "sounds": [
+        "acoustic_bass_fluid"
+      ],
+      "fx": "# legato 3 # gain 0.95",
+      "groove": ""
+    },
+    {
+      "role": "percusion",
+      "name": "Kick electrónico",
+      "sounds": [
+        "clubkick"
+      ],
+      "fx": "# gain 0.4",
+      "groove": "s \"clubkick*4\" # gain 0.4"
+    },
+    {
+      "role": "percusion",
+      "name": "Bongo bell",
+      "sounds": [
+        "cowbells"
+      ],
+      "fx": "# gain \"[1 0.7]*4\" # pan 0.6",
+      "groove": "mask \"<f!8 t!8>\" $ s \"[cowbells:11 cowbells:9]*4\" # gain \"[1 0.7]*4\" # pan 0.6"
+    },
+    {
+      "role": "melodia",
+      "name": "Trombones (moña)",
+      "sounds": [
+        "trombone_fluid"
+      ],
+      "fx": "# legato 0.7 # gain 0.9 # room 0.2 # pan 0.45",
+      "groove": ""
+    },
+    {
+      "role": "melodia",
+      "name": "Coro",
+      "sounds": [
+        "choir_aahs_fluid"
+      ],
+      "fx": "# legato 0.9 # gain 0.9 # room 0.3",
+      "groove": ""
+    },
+    {
+      "role": "armonia",
+      "name": "Electronic layer (B/C/D)",
+      "sounds": [
+        "superfm",
+        "supersaw",
+        "ts_pad"
+      ],
+      "fx": "# lpf 1600 # room 0.5 # size 0.8 # gain 0.6, mask (slow 3 \"f t f\") $ n (arp \"up\" \"<a'min7 d'min7 e'min7 d'min7>\") # room 0.4 # size 0.6 # gain 0.65, mask (slow 3 \"f f t\") $ n \"<a2 d2 e2 d2>\" # lpf (range 400 1200 $ slow 4 sine) # room 0.7 # size 0.9 # gain 0.55 ]",
+      "groove": ""
+    }
+  ],
+  "forma": [],
+  "from_song": "B · Syncopated salsa riff",
+  "literal": [
+    {
+      "id": "d1",
+      "name": "Salsa Trumpet",
+      "kind": "melodia",
+      "code": "every 2 (fast 2) $ n \"<[~ a4 ~ e5 d5 e5 ~ a4] [~ g4 ~ d5 c5 d5 ~ g4] [~ a4 e5 ~ c5 e5 ~ a4] [~ gs4 ~ e5 d5 e5 ~ a4]>\" # s \"vsco_trumpet_vib\" # legato 0.7 # room 0.3 # gain 0.95"
+    },
+    {
+      "id": "d2",
+      "name": "Congas (tumbao)",
+      "kind": "percusion",
+      "code": "mask \"<f!4 t!12>\" $ s \"congas:0 congas:1 congas:12 congas:1 congas:0 congas:1 congas:6 congas:22\" # gain \"0.75 0.65 1 0.65 0.75 0.65 1 1\" # pan 0.4"
+    },
+    {
+      "id": "d3",
+      "name": "Bongo (martillo)",
+      "kind": "percusion",
+      "code": "mask \"<f!4 t!4 f!8>\" $ s \"bongos:0 bongos:6 bongos:2 bongos:6 bongos:0 bongos:6 bongos:16 bongos:7\" {- # gain \"0.95 0.75 0.9 0.75 0.95 0.75 1 0.75\" -} # pan 0.6"
+    },
+    {
+      "id": "d4",
+      "name": "Upright bass (tumbao)",
+      "kind": "bajo",
+      "code": "mask \"<f!4 t!12>\" $ n \"<[~ ~ ~ e3 ~ ~ d3 ~] [~ ~ ~ a2 ~ ~ e3 ~] [~ ~ ~ b2 ~ ~ d3 ~] [~ ~ ~ a2 ~ ~ a2 ~]>\" # s \"acoustic_bass_fluid\" # legato 3 # gain 0.95"
+    },
+    {
+      "id": "d5",
+      "name": "Kick electrónico",
+      "kind": "percusion",
+      "code": "s \"clubkick*4\" # gain 0.4"
+    },
+    {
+      "id": "d6",
+      "name": "Bongo bell",
+      "kind": "percusion",
+      "code": "mask \"<f!8 t!8>\" $ s \"[cowbells:11 cowbells:9]*4\" # gain \"[1 0.7]*4\" # pan 0.6"
+    },
+    {
+      "id": "d7",
+      "name": "Trombones (moña)",
+      "kind": "melodia",
+      "code": "mask \"<t!4 f!8 t!4>\" $ n \"<[[c4,e4] ~ [c4,e4] ~ [b3,d4] [c4,e4] ~ ~] ~ [[d4,gs4] ~ [d4,gs4] ~ [d4,f4] [b3,e4] ~ ~] ~>\" # s \"trombone_fluid\" # legato 0.7 # gain 0.9 # room 0.2 # pan 0.45"
+    },
+    {
+      "id": "d8",
+      "name": "Coro",
+      "kind": "melodia",
+      "code": "mask \"<f!8 t!4 f!2 t!2>\" $ n \"<~ [~ ~ [d5,f5] [d5,f5] ~ [c5,e5] ~ ~]>\" # s \"choir_aahs_fluid\" # legato 0.9 # gain 0.9 # room 0.3"
+    },
+    {
+      "id": "d9",
+      "name": "Electronic layer (B/C/D)",
+      "kind": "armonia",
+      "code": "stack [\n  mask (slow 3 \"t f f\") $ n \"<a'min7 d'min7 e'min7 d'min7>\" # s \"ts_pad\" # lpf 1600 # room 0.5 # size 0.8 # gain 0.6,\n  mask (slow 3 \"f t f\") $ n (arp \"up\" \"<a'min7 d'min7 e'min7 d'min7>\") # s \"superfm\" # room 0.4 # size 0.6 # gain 0.65,\n  mask (slow 3 \"f f t\") $ n \"<a2 d2 e2 d2>\" # s \"supersaw\" # lpf (range 400 1200 $ slow 4 sine) # room 0.7 # size 0.9 # gain 0.55\n  ]"
+    }
+  ],
+  "id": "b-syncopated-salsa-riff"
+}
