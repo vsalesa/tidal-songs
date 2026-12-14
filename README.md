@@ -1,9 +1,7 @@
-![tidal-songs](tidal-songs-heading.png)
+![tidal-songs](tidal-songs-heading-en.png)
 
 # tidal-songs
 
-Mis canciones hechas con [Tidal Studio](https://github.com/vsalesa/tidal-studio) (TidalCycles). Cada canción vive en `songs/<nombre>/`.
+My songs made with [Tidal Studio](https://github.com/vsalesa/tidal-studio) (TidalCycles). Each song lives in `songs/<name>/`.
 
-My songs made with Tidal Studio (TidalCycles). Each song lives in `songs/<name>/`.
-
-Géneros en el repo: bossa nova, flamenco, salsa, merengue, bachata, reguetón, funk, house, techno, drum & bass y más.
+Genres in the repo: bossa nova, flamenco, salsa, merengue, bachata, reggaeton, funk, house, techno, drum & bass and more.
