@@ -1,0 +1,16 @@
+-- Untitled song
+-- Hecho con Tidal Studio · 76 BPM
+
+setcps (76/60/4)
+
+-- Vinyl Crackle (with the gap) (textura)
+d1 $ mask "<t!24 f!8 t!8>" $ s "noise*32" # gain 0.35 # hpf 1800 # lpf 9000 # crush 7 # pan (slow 7 sine)
+
+-- Heartbeat (percusion)
+d2 $ s "bd ~ ~ ~" # gain 0.9 # room 0.5 # size 0.6
+
+-- Memory Piano (melodia)
+d3 $ slow 2 $ n "c5 ~ eb5 ~ g4 ~ bb4 ~" # s "electric_piano_1_musyng" # gain 0.75 # room 0.6 # size 0.8 # lpf 3200
+
+-- Soft Bass (bajo)
+d4 $ slow 4 $ n "c3 ~ bb2 ~" # s "electric_piano_1_musyng" # gain 0.6 # lpf 400 # room 0.3

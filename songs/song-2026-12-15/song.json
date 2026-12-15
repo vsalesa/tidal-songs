@@ -1,0 +1,37 @@
+{
+  "name": "Untitled song",
+  "bpm": 76,
+  "style": "lofi",
+  "tracks": [
+    {
+      "id": "d1",
+      "name": "Vinyl Crackle (with the gap)",
+      "kind": "textura",
+      "code": "mask \"<t!24 f!8 t!8>\" $ s \"noise*32\" # gain 0.35 # hpf 1800 # lpf 9000 # crush 7 # pan (slow 7 sine)",
+      "muted": false
+    },
+    {
+      "id": "d2",
+      "name": "Heartbeat",
+      "kind": "percusion",
+      "code": "s \"bd ~ ~ ~\" # gain 0.9 # room 0.5 # size 0.6",
+      "muted": false
+    },
+    {
+      "id": "d3",
+      "name": "Memory Piano",
+      "kind": "melodia",
+      "code": "slow 2 $ n \"c5 ~ eb5 ~ g4 ~ bb4 ~\" # s \"electric_piano_1_musyng\" # gain 0.75 # room 0.6 # size 0.8 # lpf 3200",
+      "muted": false
+    },
+    {
+      "id": "d4",
+      "name": "Soft Bass",
+      "kind": "bajo",
+      "code": "slow 4 $ n \"c3 ~ bb2 ~\" # s \"electric_piano_1_musyng\" # gain 0.6 # lpf 400 # room 0.3",
+      "muted": false
+    }
+  ],
+  "projectId": "p1797321758987",
+  "v": 1
+}
