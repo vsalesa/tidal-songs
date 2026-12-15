@@ -7,7 +7,7 @@
       "id": "d1",
       "name": "Vinyl Crackle (with the gap)",
       "kind": "textura",
-      "code": "mask \"<t!24 f!8 t!8>\" $ s \"noise*32\" # gain 0.6 # hpf 1800 # lpf 9000 # crush 7 # pan (slow 7 sine)",
+      "code": "mask \"<t!24 f!8 t!8>\" $ s \"noise*32\" # gain 0.35 # hpf 1800 # lpf 9000 # crush 7 # pan (slow 7 sine)",
       "muted": false
     },
     {
@@ -21,7 +21,7 @@
       "id": "d3",
       "name": "Memory Piano",
       "kind": "melodia",
-      "code": "slow 4 $ n \"<[c5 ef5 g5 ~ bf5 g5 ef5 c5 ~ g4 bf4 c5 ef5 g5 ~ bf5] [ef5 g5 ~ bf5 c6 ~ bf5 g5 ef5 ~ c5 ~ g4 bf4 c5 ~] [c5 ~ ef5 ~ g5 ~ bf5 ~ g5 ~ ef5 ~ c5 ~ bf4 ~] [g4 bf4 c5 ef5 g5 bf5 c6 ~ bf5 g5 ef5 c5 ~ bf4 g4 ~] [bf5 ~ g5 ef5 ~ c5 ~ bf4 g4 bf4 c5 ef5 g5 ~ bf5 ~] [c5 ef5 g5 ~ bf5 ~ c6 bf5 g5 ef5 c5 ~ g4 bf4 ~] [~ c5 ef5 g5 bf5 ~ g5 ef5 ~ c5 bf4 ~ g4 bf4 c5 ~] [g5 bf5 c6 ~ bf5 g5 ef5 c5 ~ ef5 g5 bf5 ~ c6 ~] [ef5 g5 bf5 g5 ef5 ~ c5 bf4 g4 bf4 c5 ef5 g5 ~] [c5 ~ g5 ~ bf5 ~ g5 ~ ef5 ~ c5 ~ bf4 ~ g4 ~]>\" # s \"electric_piano_1_fluid\" # gain 0.75 # room 0.6 # size 0.8 # lpf 3200",
+      "code": "slow 4 $ n \"<[c5 eb5 g5 ~ bb5 g5 eb5 d5 c5 ~ g4 bb4 c5 eb5 ~ g5 bb5 ~ g5 eb5 c5 ~ bb4 g4 ~ bb4 c5 eb5 g5 ~] [eb5 g5 ~ bb5 c6 ~ bb5 g5 eb5 ~ d5 eb5 ~ g5 bb5 ~ c6 ~ bb5 g5 ~ eb5 d5 c5 ~ bb4 ~] [c5 ~ ~ ~ eb5 ~ g5 ~ bb5 ~ ~ ~ g5 ~ eb5 ~ c5 ~ ~ ~ bb4 ~ c5 ~ d5 eb5 g5 ~ bb5 ~] [g4 bb4 c5 eb5 ~ g5 bb5 c6 ~ bb5 g5 ~ eb5 d5 c5 ~ bb4 g4 ~ ~ bb4 d5 eb5 ~ g5 ~ bb5 ~] [bb5 ~ g5 eb5 ~ c5 ~ bb4 g4 ~ bb4 c5 ~ d5 eb5 g5 ~ ~ g5 bb5 ~ c6 ~ bb5 g5 eb5 d5 ~] [c5 d5 eb5 ~ g5 ~ bb5 ~ c6 ~ bb5 g5 ~ eb5 d5 c5 ~ g4 bb4 c5 d5 eb5 ~ g5 ~ bb5 ~] [~ ~ c5 ~ ~ eb5 ~ g5 bb5 ~ g5 ~ eb5 ~ d5 c5 bb4 ~ ~ bb4 d5 eb5 g5 ~ ~ bb5 g5 ~] [g5 bb5 c6 ~ ~ c6 bb5 ~ g5 ~ eb5 d5 c5 ~ c5 d5 eb5 g5 ~ g5 eb5 d5 c5 ~ bb4 g4 ~ ~] [eb5 ~ g5 bb5 g5 eb5 ~ c5 bb4 g4 bb4 c5 ~ d5 eb5 g5 bb5 ~ g5 ~ eb5 d5 c5 ~ bb4 ~] [c5 ~ g5 ~ bb5 ~ g5 ~ eb5 ~ c5 ~ bb4 ~ g4 ~ c5 ~ eb5 ~ g5 ~ bb5 ~ g5 ~ eb5 ~ c5 ~]>\" # s \"electric_piano_1_fluid\" # gain 0.75 # room 0.6 # size 0.8 # lpf 3200",
       "muted": false
     },
     {
@@ -57,6 +57,48 @@
       "name": "Choir Aah",
       "kind": "melodia",
       "code": "slow 4 $ n \"c4 ~ g4 ~ f4 ~ g4 ~\" # s \"choir_aahs_fluid\" # gain 0.55 # attack 0.5 # release 1.5 # room 0.75 # size 0.95 # lpf 2800",
+      "muted": false
+    },
+    {
+      "id": "d9",
+      "name": "Harp Response",
+      "kind": "melodia",
+      "code": "slow 2 $ sometimesBy 0.3 (fast 2) $ n \"<[~ ~ c4 ef4 g4 bf4 c5 ~] [~ ~ ~ bf4 ~ g4 ~ ef4] [~ ~ ~ ~ ~ ~ c5 ~] [~ c4 ef4 ~ ~ g4 bf4 ~] [~ ~ bf4 g4 ef4 c4 ~ ~] [~ ~ ~ ~ g4 bf4 ef5 g5] [~ ~ ~ d4 ~ f4 ~ bf4] [~ ef4 ~ ~ g4 ~ bf4 ~]>\" # s \"vsco_harp\" # gain 0.7 # room 0.6 # size 0.85 # lpf 6000 # delay 0.25 # delaytime 0.375 # delayfeedback 0.3",
+      "muted": false
+    },
+    {
+      "id": "d10",
+      "name": "d10",
+      "kind": "melodia",
+      "code": "slow 4 $ n \"<c4 g3 f3 g3>\" # s \"steinway_b\" # gain 0.62 # attack 0.05 # release 4 # legato 2 # room 0.75 # size 0.95 # lpf 2600",
+      "muted": false
+    },
+    {
+      "id": "d11",
+      "name": "d11",
+      "kind": "melodia",
+      "code": "slow 2 $ n \"c5 ~ eb5 ~ g5 ~ bb5 ~ ~ g5 eb5 ~ c5 ~ d5 ~\" # s \"salamander_grand\" # gain 0.6 # room 0.6 # size 0.8 # lpf 3000",
+      "muted": false
+    },
+    {
+      "id": "d12",
+      "name": "d12",
+      "kind": "melodia",
+      "code": "slow 4 $ n \"~ ~ g5 ~ ~ ~ bb5 ~ ~ c6 ~ ~ ~ bb5 g5 ~\" # s \"electric_piano_1_musyng\" # gain 0.55 # room 0.5 # delay 0.25 # delaytime 0.375 # delayfeedback 0.25 # lpf 5000",
+      "muted": false
+    },
+    {
+      "id": "d13",
+      "name": "Low Piano Bass",
+      "kind": "bajo",
+      "code": "slow 4 $ n \"c3 ~ ~ ~ g2 ~ ~ ~ f2 ~ ~ ~ g2 ~ ~ ~\" # s \"steinway_b\" # gain 0.58 # legato 2 # release 3 # room 0.7 # size 0.9 # lpf 1200",
+      "muted": false
+    },
+    {
+      "id": "d14",
+      "name": "d14",
+      "kind": "textura",
+      "code": "loopAt 4 $ s \"seashore_fluid\" # gain 0.45 # lpf 2800 # room 0.6",
       "muted": false
     }
   ],
