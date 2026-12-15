@@ -1,0 +1,28 @@
+-- Melancholic
+-- Hecho con Tidal Studio · 76 BPM
+
+setcps (76/60/4)
+
+-- Vinyl Crackle (with the gap) (textura)
+d1 $ mask "<t!24 f!8 t!8>" $ s "noise*32" # gain 0.6 # hpf 1800 # lpf 9000 # crush 7 # pan (slow 7 sine)
+
+-- Heartbeat (percusion)
+d2 $ s "bd ~ ~ ~" # gain 0.9 # room 0.5 # size 0.6
+
+-- Memory Piano (melodia)
+d3 $ slow 4 $ n "<[c5 ef5 g5 ~ bf5 g5 ef5 c5 ~ g4 bf4 c5 ef5 g5 ~ bf5] [ef5 g5 ~ bf5 c6 ~ bf5 g5 ef5 ~ c5 ~ g4 bf4 c5 ~] [c5 ~ ef5 ~ g5 ~ bf5 ~ g5 ~ ef5 ~ c5 ~ bf4 ~] [g4 bf4 c5 ef5 g5 bf5 c6 ~ bf5 g5 ef5 c5 ~ bf4 g4 ~] [bf5 ~ g5 ef5 ~ c5 ~ bf4 g4 bf4 c5 ef5 g5 ~ bf5 ~] [c5 ef5 g5 ~ bf5 ~ c6 bf5 g5 ef5 c5 ~ g4 bf4 ~] [~ c5 ef5 g5 bf5 ~ g5 ef5 ~ c5 bf4 ~ g4 bf4 c5 ~] [g5 bf5 c6 ~ bf5 g5 ef5 c5 ~ ef5 g5 bf5 ~ c6 ~] [ef5 g5 bf5 g5 ef5 ~ c5 bf4 g4 bf4 c5 ef5 g5 ~] [c5 ~ g5 ~ bf5 ~ g5 ~ ef5 ~ c5 ~ bf4 ~ g4 ~]>" # s "electric_piano_1_fluid" # gain 0.75 # room 0.6 # size 0.8 # lpf 3200
+
+-- Flute Counter (melodia)
+d4 $ slow 2 $ n "~ eb5 ~ g5 ~ bb5 ~ g5 ~ f5 ~ eb5 ~ d5 ~ c5" # s "vsco_flute" # gain 0.7 # room 0.55 # size 0.7
+
+-- Strings Chords (melodia)
+d5 $ slow 4 $ n "c'min g'min f'min g'min" # s "vsco_violins_arco" # gain 0.6 # attack 0.3 # room 0.7 # size 0.9 # lpf 3000
+
+-- Vibraphone Sparkle (melodia)
+d6 $ slow 2 $ n "g5 ~ ~ c6 ~ eb6 ~ ~ g5 ~ bb5 ~ ~ g5 ~ ~" # s "vibraphone_soft" # gain 0.65 # room 0.4 # delay 0.3 # delaytime 0.375 # delayfeedback 0.3
+
+-- Cello Low (melodia)
+d7 $ slow 4 $ n "c4 ~ ~ ~ g3 ~ ~ ~ f3 ~ ~ ~ g3 ~ ~ ~" # s "vsco_cellos_arco" # gain 0.72 # room 0.6 # size 0.8 # lpf 2500
+
+-- Choir Aah (melodia)
+d8 $ slow 4 $ n "c4 ~ g4 ~ f4 ~ g4 ~" # s "choir_aahs_fluid" # gain 0.55 # attack 0.5 # release 1.5 # room 0.75 # size 0.95 # lpf 2800
